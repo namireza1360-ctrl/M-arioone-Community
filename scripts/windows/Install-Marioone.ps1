@@ -2,10 +2,10 @@
 $ErrorActionPreference = "Stop"
 Add-Type -AssemblyName System.Windows.Forms
 Add-Type -AssemblyName System.Drawing
-[System.System.Windows.Forms.Application]::EnableVisualStyles()
+[System.Windows.Forms.Application]::EnableVisualStyles()
 $root=[System.IO.Path]::GetFullPath((Join-Path $PSScriptRoot "../.."))
 $en=Join-Path $root "SKILL.md"; $fa=Join-Path $root "SKILL.fa.md"
-if(!(Test-Path $en) -or !(Test-Path $fa)){[System.System.Windows.Forms.MessageBox]::Show("Extract the full Community ZIP before running this installer."); exit 1}
+if(!(Test-Path $en) -or !(Test-Path $fa)){[System.Windows.Forms.MessageBox]::Show("Extract the full Community ZIP before running this installer."); exit 1}
 $f=New-Object System.Windows.Forms.Form
 $f.Text="M.arioone Community Installer"; $f.Size=New-Object System.Drawing.Size(540,370); $f.StartPosition="CenterScreen"; $f.FormBorderStyle="FixedDialog"; $f.MaximizeBox=$false
 function Label($t,$x,$y,$w){$c=New-Object System.Windows.Forms.Label; $c.Text=$t; $c.Location=New-Object System.Drawing.Point($x,$y); $c.Size=New-Object System.Drawing.Size($w,25); $f.Controls.Add($c)}
