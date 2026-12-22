@@ -19,3 +19,5 @@ This policy applies only to the community files in this repository. It does not 
 ## Responsible disclosure
 
 Please allow the maintainer reasonable time to investigate and prepare a fix before publicly disclosing a vulnerability. Do not access, modify, or retain data that is not yours.
+
+> فارسی: [SECURITY.fa.md](SECURITY.fa.md)
