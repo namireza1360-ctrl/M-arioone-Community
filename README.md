@@ -23,6 +23,7 @@ It does not promise autonomous execution, security certification, or production 
 ## Contents
 
 - `SKILL.md` — portable community engineering instructions.
+- `INSTALLATION.md` — Windows and compatible-agent setup guidance.
 - `SECURITY.md` — vulnerability reporting guidance.
 - `CONTRIBUTING.md` — contribution expectations.
 - `LICENSE` — MIT License.
@@ -31,7 +32,7 @@ This deliberately small edition excludes internal engineering playbooks, custome
 
 ## Use
 
-Copy `SKILL.md` into a skill directory supported by your AI coding host, then ask that host to load it. Installation paths vary by product and version. The host still needs the required tools and permissions.
+Start with the [installation guide](INSTALLATION.md). In short, copy `SKILL.md` into a skill directory supported by your AI coding host, then ask that host to load it. Installation paths vary by product and version. The host still needs the required tools and permissions.
 
 ## License and commercial use
 
