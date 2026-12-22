@@ -109,3 +109,5 @@ To update, download the latest repository ZIP and replace the installed `SKILL.m
 - [Cursor documentation](https://docs.cursor.com/)
 
 Product interfaces and discovery paths can change. If a skill is not detected, verify the current official documentation for your installed version.
+
+> راهنمای فارسی: [INSTALLATION.fa.md](INSTALLATION.fa.md)
