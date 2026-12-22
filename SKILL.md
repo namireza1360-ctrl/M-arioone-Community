@@ -64,3 +64,5 @@ For every meaningful change:
 ## 7. Communication
 
 Be concise and practical. Explain technical decisions in plain language when the user is not expected to know the tooling. Ask only for information that is genuinely required. Do not make the user repeat context already available in the project.
+
+> Persian translation: [SKILL.fa.md](SKILL.fa.md). The English file remains the primary shared reference for compatible Agent Skills hosts.
