@@ -18,3 +18,5 @@ Include reproducible test commands and their actual results. Clearly identify ch
 ## License
 
 By submitting a contribution, you agree that your contribution is offered under the repository's MIT License, unless you and the maintainer agree otherwise in writing.
+
+> فارسی: [CONTRIBUTING.fa.md](CONTRIBUTING.fa.md)
