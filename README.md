@@ -11,6 +11,12 @@
 
 Repository: https://github.com/namireza1360-ctrl/M-arioone-Community
 
+
+### Windows one-click setup | نصب سریع ویندوز
+
+- **Windows 10:** Extract the ZIP and double-click [INSTALL-WINDOWS.bat](INSTALL-WINDOWS.bat). Read the [English guide](INSTALLATION.md#windows-one-click-installer) or [راهنمای فارسی](INSTALLATION.fa.md#نصبکننده-گرافیکی-ویندوز) first.
+- **ویندوز ۱۰:** فایل ZIP را استخراج و روی [INSTALL-WINDOWS.bat](INSTALL-WINDOWS.bat) دوبار کلیک کنید. ابتدا [راهنمای انگلیسی](INSTALLATION.md#windows-one-click-installer) یا [راهنمای فارسی](INSTALLATION.fa.md#نصبکننده-گرافیکی-ویندوز) را بخوانید.
+
 ## English
 
 M.arioone is a portable, human-supervised engineering-agent skill. It helps compatible AI coding agents plan software work, preserve project isolation, apply practical engineering standards, and report verifiable test evidence.
