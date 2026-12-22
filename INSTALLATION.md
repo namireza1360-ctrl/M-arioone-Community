@@ -1,3 +1,13 @@
+## Windows one-click installer
+
+1. Extract the downloaded ZIP.
+2. Double-click INSTALL-WINDOWS.bat.
+3. Select the AI tool, skill language, and global or project-only scope.
+4. For project-only installation, browse to an existing project/repository folder.
+5. Click Install, reload the AI tool, and verify that it detects the skill.
+
+The readable PowerShell source is scripts/windows/Install-Marioone.ps1. It copies only the skill instruction files. It does not require administrator rights, access the network, modify the registry, install dependencies, or execute project code. Existing skill folders are renamed as timestamped backups. GitHub Copilot is installed at repository level under .github/skills/. Product support and discovery paths may vary by version.
+
 # Installation Guide — M.arioone Community
 
 This guide installs the public Community Edition skill into compatible AI coding tools on Windows 10. The skill is a text instruction package. It does not connect accounts, grant permissions, or install GitHub, terminal, browser, or deployment tools.
